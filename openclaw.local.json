@@ -1,0 +1,7 @@
+{
+  "logging": {
+    "level": "info",
+    "consoleLevel": "debug",
+    "consoleStyle": "pretty"
+  }
+}

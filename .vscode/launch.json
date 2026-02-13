@@ -1,0 +1,121 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "type": "node",
+      "request": "launch",
+      "name": "Gateway (推荐)",
+      "program": "${workspaceFolder}/scripts/run-node.mjs",
+      "args": ["gateway", "--allow-unconfigured"],
+      "console": "integratedTerminal",
+      "skipFiles": ["<node_internals>/**"],
+      "env": {
+        "NODE_ENV": "development",
+        "OPENCLAW_SKIP_CHANNELS": "1",
+        "CLAWDBOT_SKIP_CHANNELS": "1"
+      }
+    },
+    {
+      "type": "node",
+      "request": "launch",
+      "name": "Gateway (Dev Mode)",
+      "program": "${workspaceFolder}/scripts/run-node.mjs",
+      "args": ["gateway", "--dev", "--allow-unconfigured"],
+      "console": "integratedTerminal",
+      "skipFiles": ["<node_internals>/**"],
+      "env": {
+        "NODE_ENV": "development",
+        "OPENCLAW_PROFILE": "dev",
+        "OPENCLAW_SKIP_CHANNELS": "1",
+        "CLAWDBOT_SKIP_CHANNELS": "1"
+      }
+    },
+    {
+      "type": "node",
+      "request": "launch",
+      "name": "Gateway (Verbose)",
+      "program": "${workspaceFolder}/scripts/run-node.mjs",
+      "args": ["gateway", "--allow-unconfigured", "--verbose"],
+      "console": "integratedTerminal",
+      "skipFiles": ["<node_internals>/**"],
+      "env": {
+        "NODE_ENV": "development",
+        "OPENCLAW_SKIP_CHANNELS": "1",
+        "CLAWDBOT_SKIP_CHANNELS": "1"
+      }
+    },
+    {
+      "type": "node",
+      "request": "launch",
+      "name": "Gateway (Force Port)",
+      "program": "${workspaceFolder}/scripts/run-node.mjs",
+      "args": ["gateway", "--allow-unconfigured", "--force"],
+      "console": "integratedTerminal",
+      "skipFiles": ["<node_internals>/**"],
+      "env": {
+        "NODE_ENV": "development",
+        "OPENCLAW_SKIP_CHANNELS": "1",
+        "CLAWDBOT_SKIP_CHANNELS": "1"
+      }
+    },
+    {
+      "type": "node",
+      "request": "launch",
+      "name": "OpenClaw CLI",
+      "program": "${workspaceFolder}/scripts/run-node.mjs",
+      "console": "integratedTerminal",
+      "skipFiles": ["<node_internals>/**"],
+      "env": {
+        "NODE_ENV": "development"
+      }
+    },
+    {
+      "type": "node",
+      "request": "launch",
+      "name": "OpenClaw (Dev Mode)",
+      "program": "${workspaceFolder}/scripts/run-node.mjs",
+      "args": ["--dev"],
+      "console": "integratedTerminal",
+      "skipFiles": ["<node_internals>/**"],
+      "env": {
+        "NODE_ENV": "development",
+        "OPENCLAW_PROFILE": "dev"
+      }
+    },
+    {
+      "type": "node",
+      "request": "launch",
+      "name": "TUI",
+      "program": "${workspaceFolder}/scripts/run-node.mjs",
+      "args": ["tui"],
+      "console": "integratedTerminal",
+      "skipFiles": ["<node_internals>/**"]
+    },
+    {
+      "type": "node",
+      "request": "launch",
+      "name": "UI 开发服务器 (Vite)",
+      "runtimeExecutable": "pnpm",
+      "runtimeArgs": ["run", "ui:dev"],
+      "cwd": "${workspaceFolder}",
+      "console": "integratedTerminal",
+      "skipFiles": ["<node_internals>/**"],
+      "env": {
+        "NODE_ENV": "development"
+      }
+    },
+    {
+      "type": "node",
+      "request": "launch",
+      "name": "构建 UI",
+      "runtimeExecutable": "pnpm",
+      "runtimeArgs": ["run", "ui:build"],
+      "cwd": "${workspaceFolder}",
+      "console": "integratedTerminal",
+      "skipFiles": ["<node_internals>/**"],
+      "env": {
+        "NODE_ENV": "production"
+      }
+    }
+  ]
+}

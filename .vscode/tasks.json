@@ -1,0 +1,65 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "启动 Gateway",
+      "type": "shell",
+      "command": "pnpm",
+      "args": ["start", "gateway", "--allow-unconfigured"],
+      "group": "none",
+      "presentation": {
+        "echo": true,
+        "reveal": "always",
+        "focus": true,
+        "panel": "dedicated",
+        "showReuseMessage": true,
+        "clear": true
+      },
+      "problemMatcher": [],
+      "isBackground": true,
+      "env": {
+        "OPENCLAW_SKIP_CHANNELS": "1",
+        "CLAWDBOT_SKIP_CHANNELS": "1"
+      }
+    },
+    {
+      "label": "启动 UI 开发服务器",
+      "type": "shell",
+      "command": "pnpm",
+      "args": ["ui:dev"],
+      "group": "build",
+      "presentation": {
+        "echo": true,
+        "reveal": "always",
+        "focus": true,
+        "panel": "dedicated",
+        "showReuseMessage": true,
+        "clear": true
+      },
+      "isBackground": true,
+      "problemMatcher": {
+        "pattern": {
+          "regexp": "^(.+)$",
+          "file": 1,
+          "location": 2,
+          "message": 3
+        },
+        "background": {
+          "activeOnStart": true,
+          "beginsPattern": ".*",
+          "endsPattern": ".*Local:.*http://.*"
+        }
+      }
+    },
+    {
+      "label": "启动所有服务",
+      "dependsOrder": "parallel",
+      "dependsOn": [
+        "启动 Gateway",
+        "启动 UI 开发服务器"
+      ],
+      "problemMatcher": [],
+      "detail": "同时启动 Gateway 和 UI 开发服务器"
+    }
+  ]
+}

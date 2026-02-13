@@ -1,0 +1,18 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(git fetch:*)",
+      "Bash(git merge:*)",
+      "Bash(npm start)",
+      "Bash(npm install:*)",
+      "Bash(npm start -- gateway)",
+      "Bash(npm start -- health)",
+      "Bash(npm start -- gateway stop)",
+      "Bash(tasklist:*)",
+      "Bash(findstr:*)",
+      "Bash(taskkill:*)",
+      "Bash(npm start:*)",
+      "Bash(pnpm:*)"
+    ]
+  }
+}

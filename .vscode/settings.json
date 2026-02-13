@@ -18,5 +18,15 @@
   "typescript.reportStyleChecksAsWarnings": false,
   "typescript.updateImportsOnFileMove.enabled": "always",
   "typescript.tsdk": "node_modules/typescript/lib",
-  "typescript.experimental.useTsgo": true
+  "typescript.experimental.useTsgo": true,
+  // 启用构建和运行时日志输出
+  "terminal.integrated.env.windows": {
+    "OPENCLAW_LOG_RUNNER": "1"
+  },
+  "terminal.integrated.env.linux": {
+    "OPENCLAW_LOG_RUNNER": "1"
+  },
+  "terminal.integrated.env.macos": {
+    "OPENCLAW_LOG_RUNNER": "1"
+  }
 }
